@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Drip</title>
+<meta name="description" content="Steer a drop down a rainy window and set off a cascade.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b2a43">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="Drip">
+<link rel="apple-touch-icon" href="simge-180.png"><link rel="icon" href="simge-180.png"><link rel="manifest" href="manifest.json">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap">
+<link rel="stylesheet" href="oyun.css?98b81671">
+</head>
+<body>
+<div id="sahne">
+  <canvas id="oyun"></canvas>
+  <div id="ust" hidden>
+    <button id="geri" class="yuvarlak"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  </div>
+
+  <div id="yol">
+    <section id="s-oyna">
+      <button id="oynab"><b id="oynayaz"></b></button>
+      <div id="alt">
+        <div id="modsec">
+          <button class="modb" id="mod-guclu"><svg viewBox="0 0 24 24"><path d="M13.5 2L5 13.5h5.5L9.5 22 19 10h-6z"/></svg><span id="ad-guclu"></span></button>
+          <button class="modb" id="mod-sade"><svg viewBox="0 0 24 24"><path d="M12 2.5c4 5 6.5 8.2 6.5 11.5a6.5 6.5 0 01-13 0c0-3.3 2.5-6.5 6.5-11.5z"/></svg><span id="ad-sade"></span></button>
+        </div>
+        <div id="bilgi"><span id="rekorum"></span><button id="yeniden"></button></div>
+        <button id="sira"><canvas id="siraikon"></canvas><span><b id="siraad"></b><small id="sirakalan"></small><i class="cubuk"><i id="sirabar"></i></i></span></button>
+      </div>
+    </section>
+    <section id="s-arac" class="sayfa" hidden><h2 id="aracbas"></h2><p id="aracnot"></p><div id="araclar"></div></section>
+    <section id="s-guc" class="sayfa" hidden><h2 id="gucbas"></h2><p id="gucnot"></p><div class="buyukcubuk"><i id="gucbar"></i><span id="gucsay"></span></div><div class="rozetler" id="rozetler"></div><h3 id="nadirbas"></h3><p id="nadirnot"></p><div class="rozetler" id="nadirler"></div></section>
+    <nav id="sekmeler">
+      <svg class="dalga" viewBox="0 0 400 18" preserveAspectRatio="none"><path d="M0 9C35-3 65-3 100 9s65 12 100 0 65-12 100 0 65 12 100 0v9H0z"/></svg>
+      <button class="sek" id="sek-arac"><svg viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="14" rx="4"/><path d="M4 12h16M7.5 17.5V20M16.5 17.5V20"/></svg><span></span></button>
+      <button class="sek" id="sek-oyna"><svg viewBox="0 0 24 24"><path d="M12 3c3.8 4.7 6 7.7 6 10.8a6 6 0 01-12 0C6 10.7 8.2 7.7 12 3z"/></svg><span></span></button>
+      <button class="sek" id="sek-guc"><svg viewBox="0 0 24 24"><path d="M13.5 3L6 13.5h5L10 21l8-10.5h-5.5z"/></svg><span></span><em id="yenisay" hidden></em></button>
+    </nav>
+  </div>
+
+  <div id="sagust">
+    <button id="dilb" class="yuvarlak"></button>
+    <button id="sesd" class="yuvarlak"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="dalga" d="M17 8.5a5 5 0 010 7"/></svg></button>
+  </div>
+
+  <div id="sec" hidden><h2 id="secbas"></h2><div id="gucler"></div><div id="elde"><span id="eldebas"></span><div id="eldekiler"></div></div></div>
+
+  <div id="son" hidden>
+    <div id="kagit">
+      <div id="yildiz"></div>
+      <h2 id="baslik"></h2>
+      <div id="skor"></div>
+      <p id="rekor"></p>
+      <div id="istat"></div>
+      <div id="acilan" hidden><b id="acilanbas"></b><div id="acilanlar"></div></div>
+      <div id="acilis" hidden><canvas id="acikon"></canvas><span><b id="acyazi"></b><i class="cubuk"><i id="acbar"></i></i></span></div>
+      <p id="ozet"></p>
+      <button id="tekrar" class="ana"></button>
+      <button id="bastan"></button>
+      <p id="not"></p>
+    </div>
+  </div>
+
+  <div id="detay" hidden><div id="detayic"><canvas id="dikon"></canvas><h3 id="dad"></h3><p id="dacik"></p><small id="ddurum"></small><button id="dkapat" class="ana"></button></div></div>
+</div>
+<script src="oyun.js?98b81671"></script>
+</body>
+</html>
